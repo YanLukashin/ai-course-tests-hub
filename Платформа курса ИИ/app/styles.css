@@ -193,6 +193,16 @@ body {
   box-shadow: var(--shadow);
 }
 
+a.course-link {
+  display: inline-block;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+a.course-link:hover {
+  text-decoration: underline;
+}
+
 .nav-item.active {
   background: linear-gradient(90deg, rgba(18, 214, 222, 0.17), rgba(255, 107, 23, 0.18));
 }

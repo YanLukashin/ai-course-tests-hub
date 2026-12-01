@@ -42,7 +42,9 @@ jobs:
 
       - name: Rebuild course data
         working-directory: "./Платформа курса ИИ"
-        run: node scripts/build-course-data.mjs
+        run: |
+          node scripts/build-course-data.mjs
+          node scripts/build-aa2.mjs
 
       - name: Add Pages marker
         run: touch "./Платформа курса ИИ/.nojekyll"

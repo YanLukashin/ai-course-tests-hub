@@ -556,6 +556,7 @@ const renderSidebar = () => {
     </div>
 
     <div class="nav-section-title">Навигация</div>
+    <a class="nav-item course-link" href="./aa2/index.html">AI Architect · Тесты потока 2</a>
     <button class="nav-item ${state.view === 'hub' ? 'active' : ''}" data-nav="hub">Все межмодульные тесты</button>
 
     <div class="nav-section-title">Модули 1–6</div>
@@ -570,6 +571,10 @@ const renderHub = () => {
     <section class="screen">
       <h1 class="headline">${escapeHtml(state.data.siteTitle)}</h1>
       <div class="subline">[Static LMS] отдельный портал проверки знаний для живого потока</div>
+
+      <div class="lesson-actions">
+        <a class="btn primary course-link" href="./aa2/index.html">Тесты по занятиям 1–4 · Второй поток AI Architect</a>
+      </div>
 
       <div class="panel">
         <span class="badge">Модулей в хабе: ${DISPLAY_MODULES.length}</span>
